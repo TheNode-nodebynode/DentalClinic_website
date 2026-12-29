@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: smileclinic
+    runtime: docker
+    healthCheckPath: /api/health
+    disk:
+      name: smileclinic-call-records
+      mountPath: /app/data
+      sizeGB: 1
