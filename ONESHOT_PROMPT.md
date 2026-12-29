@@ -662,7 +662,7 @@ Order of sections, each wrapped so `data-reveal` animates the inner blocks (NOT 
   of our clinical staff is not only highly qualified but deeply passionate about helping patients
   achieve healthier smiles."
 - Three doctor cards (photo + name + role + small social icons). Use names whose implied gender matches
-  the generated portrait, e.g. "Dr. Ananya Sharma — Pediatric Dentist" (female photo), "Dr. Rishi Kulkarni
+  the generated portrait, e.g. "Dr. Bhumi Bangad — Pediatric Dentist" (female photo), "Dr. Rishi Kulkarni
   Menon — General Dentist", "Dr. Rajesh Nair — Implant Specialist".
 
 ### 7.6 Testimonials slider
@@ -1791,7 +1791,7 @@ SCRIPTS (every page, immediately before `</body>`, after the footer):
       <p class="lead">Each member of our clinical staff is highly qualified and deeply passionate about helping patients achieve healthier smiles.</p>
     </div>
     <div class="team-grid">
-      <div class="team-card" data-reveal><img src="assets/img/gen_team-1.jpg" alt="Dr. Ananya Sharma"/><div class="name-plate"><span><b>Dr. Ananya Sharma</b>Pediatric Dentist</span></div></div>
+      <div class="team-card" data-reveal><img src="assets/img/gen_team-1.jpg" alt="Dr. Bhumi Bangad"/><div class="name-plate"><span><b>Dr. Bhumi Bangad</b>Pediatric Dentist</span></div></div>
       <div class="team-card" data-reveal><img src="assets/img/gen_team-2.jpg" alt="Dr. Marcus Reed"/><div class="name-plate"><span><b>Dr. Marcus Reed</b>General Dentist</span></div></div>
       <div class="team-card" data-reveal><img src="assets/img/gen_team-4.jpg" alt="Dr. Rajesh Nair"/><div class="name-plate"><span><b>Dr. Rajesh Nair</b>Implant Specialist</span></div></div>
     </div>
@@ -1889,7 +1889,7 @@ below. Every section that should animate carries `data-reveal`; nothing starts a
 <section class="section"><div class="container">
   <div class="sec-head" data-reveal><span class="eyebrow"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0C6.4 3.2 8.8 5.6 12 6C8.8 6.4 6.4 8.8 6 12C5.6 8.8 3.2 6.4 0 6C3.2 5.6 5.6 3.2 6 0Z" fill="currentColor"/></svg> Our Team</span><h2>Meet the people behind your smile</h2></div>
   <div class="team-grid">
-    <div class="team-card" data-reveal><img src="assets/img/gen_team-1.jpg" alt="Dr. Ananya Sharma"/><div class="name-plate"><span><b>Dr. Ananya Sharma</b>Pediatric Dentist</span></div></div>
+    <div class="team-card" data-reveal><img src="assets/img/gen_team-1.jpg" alt="Dr. Bhumi Bangad"/><div class="name-plate"><span><b>Dr. Bhumi Bangad</b>Pediatric Dentist</span></div></div>
     <div class="team-card" data-reveal><img src="assets/img/gen_team-2.jpg" alt="Dr. Marcus Reed"/><div class="name-plate"><span><b>Dr. Marcus Reed</b>General Dentist</span></div></div>
     <div class="team-card" data-reveal><img src="assets/img/gen_team-3.jpg" alt="Dr. Hana Park"/><div class="name-plate"><span><b>Dr. Hana Park</b>Hygienist</span></div></div>
     <div class="team-card" data-reveal><img src="assets/img/gen_team-4.jpg" alt="Dr. Rajesh Nair"/><div class="name-plate"><span><b>Dr. Rajesh Nair</b>Implant Specialist</span></div></div>
